@@ -1,0 +1,1 @@
+Nepal Life portal corrected build. Copy your existing working config.js before testing. Open via Live Server. Check login, role scope, Monthly Scheme, Other Scheme, upload and history in staging before GitHub deployment. No database migration included.
